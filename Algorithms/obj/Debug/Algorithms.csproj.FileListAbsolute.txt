@@ -1,0 +1,7 @@
+C:\Users\yznmk\Desktop\College\2-18\Algorithms\Algorithms\bin\Debug\Algorithms.exe.config
+C:\Users\yznmk\Desktop\College\2-18\Algorithms\Algorithms\bin\Debug\Algorithms.exe
+C:\Users\yznmk\Desktop\College\2-18\Algorithms\Algorithms\bin\Debug\Algorithms.pdb
+C:\Users\yznmk\Desktop\College\2-18\Algorithms\Algorithms\obj\Debug\Algorithms.csproj.AssemblyReference.cache
+C:\Users\yznmk\Desktop\College\2-18\Algorithms\Algorithms\obj\Debug\Algorithms.csproj.CoreCompileInputs.cache
+C:\Users\yznmk\Desktop\College\2-18\Algorithms\Algorithms\obj\Debug\Algorithms.exe
+C:\Users\yznmk\Desktop\College\2-18\Algorithms\Algorithms\obj\Debug\Algorithms.pdb
